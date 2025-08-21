@@ -1,0 +1,38 @@
+ :root {
+            --primarycolor: #7ba3dfa8;
+            --secondarycolor: #4873cf;
+            --fcolor: white;
+            --brdr: 2px solid black;
+            --ffamily: sans-serif;
+            --shadow: 3px 3px 2px 2px #475b86;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+     
+        .d2 {
+            height: 450px;
+            width: 750px;
+            margin: 0 auto;
+            border-radius: 15px;
+            background-color: var(--secondarycolor);
+            font-family: var(--ffamily);
+            text-align: center;
+            color: var(--fcolor);
+            box-shadow: var(--shadow);
+        }
+
+        button{
+            background-color: white;
+            border-radius: 15px;
+            height: 7%;
+            width: 15%;
+            color: black;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
